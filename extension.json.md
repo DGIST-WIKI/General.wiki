@@ -122,4 +122,4 @@ extension.json이 포함하는 정보들은,
 	],
 	"load_composer_autoloader": true,
 	"manifest_version": 1
-}
+    }
